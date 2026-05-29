@@ -1,0 +1,5 @@
+using Domain.ValueObjects;
+
+var username = new Username("alex");
+
+Console.WriteLine(username);
