@@ -7,6 +7,7 @@ public class BookingStatusValidator : IValidator<string>
 {
     public void Validate(string value)
     {
+        var r = Status.
         string[] statuses =
         [
             "ACTIVE",
@@ -15,5 +16,11 @@ public class BookingStatusValidator : IValidator<string>
 
         if (!statuses.Contains(value))
             throw new ArgumentInvalidValueException("Статус бронирования");
+    }
+
+    public enum Status
+    { 
+    Active,
+
     }
 }
