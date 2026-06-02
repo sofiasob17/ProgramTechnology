@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.ValueObjects.Exceptions;
-public class ArgumentShortValueException(string paramName, int minLength)
+public class ArgumentShortValueException(string fieldName, int minLength)
     : ArgumentException(
-        $"Argument \"{paramName}\" must contain at least {minLength} characters.",
-        paramName);
+        $"Аргумент \"{fieldName}\" должно содержать как минимум {minLength} значение.",
+        fieldName);

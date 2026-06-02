@@ -8,6 +8,6 @@ public class RentalPeriodValidator : IValidator<int>
     public void Validate(int value)
     {
         if (value <= 0)
-            throw new ArgumentInvalidValueException(nameof(value));
+            throw new ArgumentInvalidValueException("Период аренды");
     }
 }

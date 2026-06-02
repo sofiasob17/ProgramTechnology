@@ -1,5 +1,5 @@
 ﻿
 namespace Domain.ValueObjects.Exceptions;
 
-public class ValidatorNullException(string paramName)
-: ArgumentNullException(paramName, $"Validator \"{paramName}\" must be specified for type.");
+public class ValidatorNullException(string fieldName)
+: ArgumentNullException(fieldName, $"Валидатор \"{fieldName}\" должен быть указан для типа.");

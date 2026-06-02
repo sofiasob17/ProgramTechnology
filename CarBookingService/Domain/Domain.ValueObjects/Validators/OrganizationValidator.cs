@@ -8,12 +8,12 @@ public class OrganizationValidator : IValidator<string>
     public void Validate(string value)
     {
         if (string.IsNullOrWhiteSpace(value))
-            throw new ArgumentNullOrWhiteSpaceException(nameof(value));
+            throw new ArgumentNullOrWhiteSpaceException("Организация");
 
         if (value.Length < 2)
-            throw new ArgumentShortValueException(nameof(value), 2);
+            throw new ArgumentShortValueException("Организация", 2);
 
         if (value.Length > 100)
-            throw new ArgumentLongValueException(nameof(value), 100);
+            throw new ArgumentLongValueException("Организация", 100);
     }
 }

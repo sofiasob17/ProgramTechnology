@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.ValueObjects.Exceptions;
-public class ArgumentLongValueException(string paramName, int maxLength)
+public class ArgumentLongValueException(string fieldName, int maxLength)
     : ArgumentException(
-        $"Argument \"{paramName}\" cannot exceed {maxLength} characters.",
-        paramName);
+        $"Аргумент \"{fieldName}\" не может превысить {maxLength} значение.",
+        fieldName);

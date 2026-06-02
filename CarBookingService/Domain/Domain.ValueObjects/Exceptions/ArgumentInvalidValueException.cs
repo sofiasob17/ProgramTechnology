@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.ValueObjects.Exceptions;
-public class ArgumentInvalidValueException(string paramName)
+public class ArgumentInvalidValueException(string fieldName)
     : ArgumentException(
-        $"Argument \"{paramName}\" contains invalid value.",
-        paramName);
+        $"Аргумент\"{fieldName}\" содержит недопустимое значение",
+        fieldName);

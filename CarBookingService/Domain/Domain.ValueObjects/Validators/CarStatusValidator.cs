@@ -15,6 +15,6 @@ public class CarStatusValidator : IValidator<string>
         ];
 
         if (!statuses.Contains(value))
-            throw new ArgumentInvalidValueException(nameof(value));
+            throw new ArgumentInvalidValueException("Статус автомобиля");
     }
 }

@@ -7,10 +7,10 @@ public class ProductionYearValidator : IValidator<int>
 {
     public void Validate(int value)
     {
-        if (value < 1950)
-            throw new ArgumentInvalidValueException(nameof(value));
+        if (value < 1900)
+            throw new ArgumentInvalidValueException("Год выпуска автомобиля");
 
         if (value > DateTime.UtcNow.Year + 1)
-            throw new ArgumentInvalidValueException(nameof(value));
+            throw new ArgumentInvalidValueException("Год выпуска автомобиля");
     }
 }

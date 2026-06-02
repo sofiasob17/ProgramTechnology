@@ -14,6 +14,6 @@ public class BookingStatusValidator : IValidator<string>
         ];
 
         if (!statuses.Contains(value))
-            throw new ArgumentInvalidValueException(nameof(value));
+            throw new ArgumentInvalidValueException("Статус бронирования");
     }
 }

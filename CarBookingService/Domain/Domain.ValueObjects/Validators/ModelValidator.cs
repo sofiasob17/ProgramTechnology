@@ -8,9 +8,9 @@ public class ModelValidator : IValidator<string>
     public void Validate(string value)
     {
         if (string.IsNullOrWhiteSpace(value))
-            throw new ArgumentNullOrWhiteSpaceException(nameof(value));
+            throw new ArgumentNullOrWhiteSpaceException("Модель автомобиля");
 
         if (value.Length > 50)
-            throw new ArgumentLongValueException(nameof(value), 50);
+            throw new ArgumentLongValueException("Модель автомобиля", 50);
     }
 }

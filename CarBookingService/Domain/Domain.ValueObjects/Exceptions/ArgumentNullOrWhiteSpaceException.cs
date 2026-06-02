@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace Domain.ValueObjects.Exceptions;
-public class ArgumentNullOrWhiteSpaceException(string paramName)
+public class ArgumentNullOrWhiteSpaceException(string fieldName)
     : ArgumentException(
-        $"Argument \"{paramName}\" cannot be null, empty or whitespace.",
-        paramName);
+        $"Аргумент \"{fieldName}\" не может быть пустым или пробелом.",
+        fieldName);

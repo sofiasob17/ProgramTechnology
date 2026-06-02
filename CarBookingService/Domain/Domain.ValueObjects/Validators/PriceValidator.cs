@@ -8,6 +8,6 @@ public class PriceValidator : IValidator<decimal>
     public void Validate(decimal value)
     {
         if (value <= 0)
-            throw new ArgumentInvalidValueException(nameof(value));
+            throw new ArgumentInvalidValueException("Прайс");
     }
 }
