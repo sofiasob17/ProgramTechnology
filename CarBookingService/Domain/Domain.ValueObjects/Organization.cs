@@ -3,7 +3,16 @@ using Domain.ValueObjects.Validators;
 
 namespace Domain.ValueObjects;
 
-public class Organization(string value)
-    : ValueObject<string>(
-        new OrganizationValidator(),
-        value);
+public class Organization : ValueObject<string>
+{
+    private Organization()
+    {
+    }
+
+    public Organization(string value)
+        : base(
+            new OrganizationValidator(),
+            value)
+    {
+    }
+}

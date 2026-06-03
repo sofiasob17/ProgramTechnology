@@ -2,8 +2,16 @@
 using Domain.ValueObjects.Validators;
 
 namespace Domain.ValueObjects;
+public class ProductionYear : ValueObject<int>
+{
+    private ProductionYear()
+    {
+    }
 
-public class ProductionYear(int value)
-    : ValueObject<int>(
-        new ProductionYearValidator(),
-        value);
+    public ProductionYear(int value)
+        : base(
+            new ProductionYearValidator(),
+            value)
+    {
+    }
+}

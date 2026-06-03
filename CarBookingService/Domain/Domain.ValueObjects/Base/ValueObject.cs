@@ -4,13 +4,22 @@ namespace Domain.ValueObjects.Base;
 
 public abstract class ValueObject<T> : IEquatable<ValueObject<T>>
 {
-    public T Value { get; }
+    public T Value { get; protected set; }
 
-    protected ValueObject(IValidator<T> validator, T value)
+    protected ValueObject()
+    {
+        Value = default!;
+    }
+
+    protected ValueObject(
+        IValidator<T> validator,
+        T value)
     {
         if (validator == null)
             throw new ValidatorNullException(nameof(validator));
+
         validator.Validate(value);
+
         Value = value;
     }
 

@@ -3,7 +3,16 @@ using Domain.ValueObjects.Validators;
 
 namespace Domain.ValueObjects;
 
-public class RentalPeriod(int value)
-    : ValueObject<int>(
-        new RentalPeriodValidator(),
-        value);
+public class RentalPeriod : ValueObject<int>
+{
+    private RentalPeriod()
+    {
+    }
+
+    public RentalPeriod(int value)
+        : base(
+            new RentalPeriodValidator(),
+            value)
+    {
+    }
+}

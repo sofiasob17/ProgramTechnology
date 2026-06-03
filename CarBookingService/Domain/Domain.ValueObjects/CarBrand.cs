@@ -3,7 +3,16 @@ using Domain.ValueObjects.Validators;
 
 namespace Domain.ValueObjects;
 
-public class CarBrand(string value)
-    : ValueObject<string>(
-        new BrandValidator(),
-        value);
+public class CarBrand : ValueObject<string>
+{
+    private CarBrand()
+    {
+    }
+
+    public CarBrand(string value)
+        : base(
+            new BrandValidator(),
+            value)
+    {
+    }
+}
